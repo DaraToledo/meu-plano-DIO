@@ -1,0 +1,40 @@
+Com base no objetivo e nas minhas respostas de contexto (ponto de partida, motivo pessoal e disponibilidade), gere:
+
+1. Resumo do Objetivo (formatado para a base `Objetivos`, com Prazo Alvo realista).
+2. Tabela de Plano de Ação contendo de 6 a 10 tarefas atômicas, ordenadas por sequência lógica, com as colunas:
+   - Tarefa (verbo no infinitivo + entregável claro)
+   - Etapa / Marco
+   - Prioridade (Alta, Média ou Baixa)
+   - Tempo Estimado (em minutos, respeitando minha disponibilidade)
+   - Status inicial (`A fazer`)
+3. Tabela de Obstáculos Previstos (3 riscos reais ligados à minha rotina) com as colunas:
+   - Obstáculo
+   - Gatilho
+   - Plano B (Contingência mínima de 15 a 20 minutos)
+
+Regras:
+- Nunca crie tarefas genéricas como "Estudar X". Especifique a entrega (ex.: "Criar consulta SQL de filtro e salvar no repositório").
+- Mantenha a padronização das colunas para facilitar a cópia direta para o Notion.
+
+
+
+
+Receba a lista de tarefas geradas no `Plano de Ação` e os meus horários livres na `Rotina Semanal`.
+Distribua as tarefas da semana atual respeitando:
+- A soma do `Tempo Estimado` nunca deve ultrapassar a `Carga Disponível` de cada bloco.
+- Tarefas de `Prioridade: Alta` devem ocupar os blocos de maior energia mental.
+- Deixe pelo menos 15% de margem livre na semana para imprevistos.
+
+Entregue a distribuição em uma tabela com as colunas:
+| Dia / Bloco | Tarefa Alocada | Tempo Estimado | Foco |
+
+
+
+
+Analise os dados da minha semana (tarefas concluídas, tarefas pendentes, percentual atual do Rollup `Progresso` e obstáculos ocorridos).
+
+Entregue uma revisão objetiva em 4 blocos:
+1. Diagnóstico Rápido: taxa de conclusão e avanço no Rollup do objetivo.
+2. O que funcionou: padrões positivos de horário ou execução.
+3. Ajuste de Rota: o que será replanejado, reduzido ou delegado na próxima semana (sem gerar culpa ou sobrecarga).
+4. Top 3 Prioridades da Próxima Semana: as 3 próximas tarefas da fila com maior impacto no objetivo.
